@@ -1,0 +1,1 @@
+idf_component_register(SRCS "main.c" "halo_draw.cpp" "halo_frame.cpp" "face.cpp" INCLUDE_DIRS "." REQUIRES esp_timer mdns esp_event esp_iris esp_netif esp_wifi esp_driver_i2c esp_driver_spi esp_driver_gpio esp_driver_ledc esp_driver_i2s esp_psram esp_lcd app_update nvs_flash)

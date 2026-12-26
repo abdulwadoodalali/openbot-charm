@@ -1,0 +1,12 @@
+/shots/
+/upstream/
+/s3/build/
+/s3/managed_components/
+/s3/sdkconfig
+/s3/sdkconfig.old
+*.bin
+*.raw
+*.log
+.env*
+.DS_Store
+__pycache__/

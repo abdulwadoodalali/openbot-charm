@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+set(ESP_IRIS_BUILD_PROFILE tcp CACHE STRING "Iris transport")
+set(EXTRA_COMPONENT_DIRS "${CMAKE_CURRENT_LIST_DIR}/../upstream/ESP-Iris/components/esp_iris")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(PROJECT_VER "20")
+project(iris_watch)

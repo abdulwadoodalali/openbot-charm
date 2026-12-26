@@ -46,4 +46,4 @@ make gallery
 
 This is a **device-side developer preview**. The working prototype uses a separate Mac bridge for speech, OpenBot delivery and optional TerpPilot requests. That bridge and personal settings are excluded from this snapshot. A fresh watch cannot connect to OpenBot from this checkout alone.
 
-Read the [release checklist and credits](docs/release.md) before sharing or flashing. No project-wide license has been selected yet.
+Read the [release checklist and credits](docs/release.md) before sharing or flashing. Included third-party code and fonts keep their own licenses, listed in the [third-party notices](THIRD_PARTY_NOTICES.md). No project-wide license has been selected yet.

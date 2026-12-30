@@ -18,6 +18,51 @@ Tilt the watch and the little characters roll into place. Tap one to open its ch
 
 Imagine asking a design agent for two sketches. You can put your phone away. When the agent asks which one to refine, tap **Moon** or hold and say “Try the moon with a thinner outline.” The watch sends the reply back to the same question.
 
+## Architecture
+
+```mermaid
+flowchart TB
+  subgraph Watch["ESP32 Watch (tested on LILYGO T-Watch S3)"]
+    UI["Home Eyes & Agent Crew (240x240)"]
+    Voice["Voice Capture & Live Transcript"]
+    Controls["Tap Replies & Button Agent Switch"]
+    Sky["Skydive Screen (Swipe Flip + Dictate)"]
+  end
+
+  subgraph Phone["Phone Companion App"]
+    Config["Themes, Light Mode & Widgets (CPU %, Countdowns)"]
+  end
+
+  subgraph Transport["Local Transport"]
+    Relay["ESP-Iris & Encrypted Second Wi-Fi Relay"]
+  end
+
+  subgraph Mac["Mac Host Bridge"]
+    STT["Speech Transcription"]
+    Router["Request & Reply Router"]
+    Drafts["Mac Review Drafts (Skydive)"]
+  end
+
+  subgraph OpenBot["OpenBot Agent Crew"]
+    Chief["Chief of Staff"]
+    Crew["Specialist Agents (X, Prototype Builder, etc.)"]
+    Plans["Streaming Replies & Task Progress"]
+  end
+
+  Phone -->|"Sync themes & widgets"| Watch
+  Voice -->|"Audio stream"| Relay
+  Controls -->|"Tap / agent switch"| Relay
+  Sky -->|"Dictated draft"| Relay
+  Relay --> STT
+  STT --> Router
+  Router -->|"Agent requests (no sensitive approvals by voice)"| Chief
+  Chief <--> Crew
+  Chief --> Plans
+  Plans -->|"Streaming text & task steps"| Relay
+  Relay -->|"Render captions, replies & status"| UI
+  Router -->|"Drafts for review"| Drafts
+```
+
 ## Try it without a watch
 
 On macOS with a C++17 compiler and Make, run the input tests from the repository root.

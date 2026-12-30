@@ -2,16 +2,15 @@
 
 **A voice companion for OpenBot on the LILYGO T-Watch S3.** Pick an agent, hold to talk and get an answer on your wrist.
 
-<p align="center">
-  <img src="docs/screens/crew.png" width="23%" alt="Five colorful agents settled at the bottom of the watch">
-  <img src="docs/screens/home.png" width="23%" alt="Two quiet eyes in idle mode">
-  <img src="docs/screens/ask.png" width="23%" alt="Chief asks which sketch to refine, Moon or Sun">
-  <img src="docs/screens/voice.png" width="23%" alt="Listening to a spoken reply">
-</p>
+![OpenBot Charm hero](docs/showcase/01-hero.png)
+![Press to speak, streaming reply, and task progress](docs/showcase/02-voice-flow.png)
+![Crew working status](docs/showcase/03-crew-working.png)
+![Phone-configured light theme and widgets](docs/showcase/04-themes-widgets.png)
+![Skydive mode and voice draft capture](docs/showcase/05-skydive.png)
 
-*Choose an agent · Glance at its eyes · Tap an answer · Hold to speak*
+*Press to speak · Live wrist transcript · Streaming reply · Task progress*
 
-These 240 × 240 screenshots come from the version 20 watch renderer running on a desktop with sample conversations.
+These 1920 × 1080 showcase cards frame v40 firmware renders with sample data (native 240 × 240 captures live in [docs/screens/v40](docs/screens/v40)).
 
 ## What fits on a wrist?
 
@@ -41,16 +40,6 @@ make gallery
 | Chat, tasks and replies | [Watch interface](s3/main/face.cpp) |
 | Reproducible screenshots | [Scripted gestures](tests/gallery.cpp) |
 | Hardware and pairing | [Developer notes](docs/device.md) |
-
-## Showcase (v40)
-
-High-resolution 1920 × 1080 showcase cards built from v40 firmware renders with sample data (native 240 × 240 captures live in [docs/screens/v40](docs/screens/v40)):
-
-![OpenBot Charm hero](docs/showcase/01-hero.png)
-![Press to speak, streaming reply, and task progress](docs/showcase/02-voice-flow.png)
-![Crew working status](docs/showcase/03-crew-working.png)
-![Phone-configured light theme and widgets](docs/showcase/04-themes-widgets.png)
-![Skydive mode and voice draft capture](docs/showcase/05-skydive.png)
 
 ## Project status
 

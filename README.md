@@ -42,6 +42,16 @@ make gallery
 | Reproducible screenshots | [Scripted gestures](tests/gallery.cpp) |
 | Hardware and pairing | [Developer notes](docs/device.md) |
 
+## Showcase (v40)
+
+High-resolution 1920 × 1080 showcase cards built from v40 firmware renders with sample data (native 240 × 240 captures live in [docs/screens/v40](docs/screens/v40)):
+
+![OpenBot Charm hero](docs/showcase/01-hero.png)
+![Press to speak, streaming reply, and task progress](docs/showcase/02-voice-flow.png)
+![Crew working status](docs/showcase/03-crew-working.png)
+![Phone-configured light theme and widgets](docs/showcase/04-themes-widgets.png)
+![Skydive mode and voice draft capture](docs/showcase/05-skydive.png)
+
 ## Project status
 
 This is a **device-side developer preview**. The working prototype uses a separate Mac bridge for speech, OpenBot delivery and optional TerpPilot requests. That bridge and personal settings are excluded from this snapshot. A fresh watch cannot connect to OpenBot from this checkout alone.

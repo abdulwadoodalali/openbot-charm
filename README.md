@@ -49,7 +49,8 @@ flowchart TB
     Plans["Streaming Replies & Task Progress"]
   end
 
-  Phone -->|"Sync themes & widgets"| Watch
+  Phone -->|"Sync themes & widgets"| Router
+  Router -->|"Push theme & widget updates"| Relay
   Voice -->|"Audio stream"| Relay
   Controls -->|"Tap / agent switch"| Relay
   Sky -->|"Dictated draft"| Relay
@@ -85,6 +86,7 @@ make gallery
 | Chat, tasks and replies | [Watch interface](s3/main/face.cpp) |
 | Reproducible screenshots | [Scripted gestures](tests/gallery.cpp) |
 | Hardware and pairing | [Developer notes](docs/device.md) |
+| Phone companion app | [Expo app & setup](apps/watch-app/README.md) |
 
 ## Project status
 

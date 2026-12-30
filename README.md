@@ -1,6 +1,6 @@
 # OpenBot Charm
 
-**A voice companion for OpenBot on the LILYGO T-Watch S3.** Pick an agent, hold to talk and get an answer on your wrist.
+**A voice companion for OpenBot on ESP32 (tested on LILYGO T-Watch S3).** Pick an agent, hold to talk and get an answer on your wrist.
 
 ![OpenBot Charm hero](docs/showcase/01-hero.png)
 ![Press to speak, streaming reply, and task progress](docs/showcase/02-voice-flow.png)

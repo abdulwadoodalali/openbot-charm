@@ -1,6 +1,6 @@
 # Device notes
 
-The target is a LILYGO T-Watch S3 with an ESP32-S3, 16 MB flash and a 240 × 240 display. The UI draws bands of pixels so an idle screen can skip redraws.
+Built for ESP32 (tested on LILYGO T-Watch S3 with an ESP32-S3, 16 MB flash and a 240 × 240 display). The UI draws bands of pixels so an idle screen can skip redraws.
 
 ## Build only
 

@@ -229,7 +229,7 @@ function Connect({ mac, setMac, onPaired }) {
       <View style={{ marginBottom: 24 }}>
         <Watch size={120} />
       </View>
-      <Text style={s.pairTitle}>Pair Your Watch</Text>
+      <Text style={s.pairTitle}>Pair Charm</Text>
       <Text style={s.pairSub}>Keep your iPhone and Mac on the same Wi-Fi network.</Text>
 
       <Pressable
@@ -269,7 +269,7 @@ function Connect({ mac, setMac, onPaired }) {
             accessibilityLabel="Connect watch"
             style={({ pressed }) => [s.primaryBtn, (busy || digits.length !== 6) && s.disabledBtn, pressed && { opacity: 0.75 }]}
           >
-            <Text style={s.primaryBtnText}>{busy ? 'Connecting...' : 'Connect Watch'}</Text>
+            <Text style={s.primaryBtnText}>{busy ? 'Connecting...' : 'Connect Charm'}</Text>
           </Pressable>
         </View>
       )}
@@ -404,7 +404,7 @@ function Main() {
       <SafeAreaView style={[s.screen, s.centerScreen]} edges={['top', 'bottom']}>
         <StatusBar style="light" />
         <Watch size={108} />
-        <Text style={s.loadingTitle}>{offline ? 'Watch Offline' : 'Connecting to Watch...'}</Text>
+        <Text style={s.loadingTitle}>{offline ? 'Charm Offline' : 'Connecting to Charm...'}</Text>
         <Text style={s.loadingSub}>{offline || 'Checking Wi-Fi and Mac bridge'}</Text>
         {!!offline && (
           <View style={{ flexDirection: 'row', gap: 12, marginTop: 20 }}>
@@ -540,7 +540,7 @@ function Main() {
       {/* Top Large Header + Non-Blocking Status Pill */}
       <View style={s.header}>
         <Text style={s.largeTitle}>
-          {tab === 'watch' ? 'My Watch' : tab === 'gallery' ? 'Face Gallery' : 'Actions'}
+          {tab === 'watch' ? 'My Charm' : tab === 'gallery' ? 'Face Gallery' : 'Actions'}
         </Text>
         <Pressable
           onPress={() => setSheet('connection')}
@@ -568,7 +568,7 @@ function Main() {
               <Watch choice={choice} catalog={catalog} facts={live.preview} battery={watch.battery} size={112} />
             </Pressable>
             <View style={s.heroInfo}>
-              <Text style={s.heroName}>Iris Watch</Text>
+              <Text style={s.heroName}>Charm</Text>
               <Text style={s.heroMeta}>
                 {isOnline ? `${watch.wifi ? `Wi-Fi · ${watch.wifi}` : 'Mac Bridge'}${watch.bt ? ' · BT On' : ''}` : 'Check Wi-Fi & Mac bridge'}
               </Text>
@@ -828,7 +828,7 @@ function Main() {
             {shot && !simPreview && (
               <View style={s.shotActions}>
                 <Pressable
-                  onPress={() => Share.share({ message: 'Iris Watch screenshot', url: shot.image }).catch(() => {})}
+                  onPress={() => Share.share({ message: 'Charm screenshot', url: shot.image }).catch(() => {})}
                   accessibilityRole="button"
                   accessibilityLabel="Share screenshot"
                   style={s.secondaryPill}
@@ -925,7 +925,7 @@ function Main() {
       {/* 3-Tab iOS Bottom Navigation */}
       <View style={s.tabBar}>
         {[
-          { id: 'watch', label: 'My Watch', Icon: WatchIcon },
+          { id: 'watch', label: 'My Charm', Icon: WatchIcon },
           { id: 'gallery', label: 'Face Gallery', Icon: GalleryIcon },
           { id: 'actions', label: 'Actions', Icon: BoltIcon },
         ].map(({ id, label, Icon }) => {

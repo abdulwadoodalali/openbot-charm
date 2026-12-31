@@ -86,7 +86,7 @@ make gallery
 | Chat, tasks and replies | [Watch interface](s3/main/face.cpp) |
 | Reproducible screenshots | [Scripted gestures](tests/gallery.cpp) |
 | Hardware and pairing | [Developer notes](docs/device.md) |
-| Phone companion app | [Expo app & setup](apps/watch-app/README.md) |
+| Phone companion app | [Expo app, pairing and screenshots](apps/watch-app/README.md#screenshots) |
 
 ## Project status
 

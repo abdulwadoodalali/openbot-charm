@@ -74,6 +74,7 @@ static void events(void *arg,esp_event_base_t base,int32_t id,void *data){
  }
 }
 void app_main(void){
+  esp_rom_printf("Charm %s (build %s)\n",CHARM_VERSION,CHARM_BUILD);
  OK(nvs_flash_init());
  setenv("TZ","EST5EDT,M3.2.0,M11.1.0",1);tzset(); hardware();if(!lcd||!touch)abort();pmic=pmic_dev;haptic=haptic_dev;board_begin();ui_begin();
  wifi_config_t w={0};

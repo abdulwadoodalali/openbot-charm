@@ -2,7 +2,7 @@
   "expo": {
     "name": "Charm",
     "slug": "watch-app",
-    "version": "1.0.0",
+    "version": "0.4.9",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",

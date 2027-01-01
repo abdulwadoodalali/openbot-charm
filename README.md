@@ -1,5 +1,7 @@
 # OpenBot Charm
 
+**[Release 0.4.9](docs/release.md)** · Firmware and phone companion developer preview.
+
 **A voice companion for OpenBot on ESP32 (tested on LILYGO T-Watch S3).** Pick an agent, hold to talk and get an answer on your wrist.
 
 ![OpenBot Charm hero](docs/showcase/01-hero.png)

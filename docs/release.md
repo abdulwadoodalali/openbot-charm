@@ -1,4 +1,12 @@
-# Before public release
+# Charm 0.4.9
+
+The first semantic release maps Waveshare build 49 to tag `v0.4.9`. This repository includes the T-Watch S3 firmware (device build 20) and the companion app. The Waveshare source is outside this snapshot.
+
+The startup log prints the release and device build separately. Keep `PROJECT_VER` numeric for device updates and bridge feature checks. Each board advances its own build counter.
+
+For each release, update `CHARM_VERSION` in the firmware CMake project and the companion version in `app.json`, `package.json` and both root entries in `package-lock.json`. Run `make test` and tag the checked commit as `vMAJOR.MINOR.PATCH`. The next compatible fix is `0.4.10`.
+
+## Before public release
 
 - [x] Generate the four screens from sample data and run the desktop reply tests.
 - [x] Identify the Halo renderer source and include its MIT license.
